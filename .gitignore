@@ -1,0 +1,22 @@
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Configuración de editores
+.vscode/
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
